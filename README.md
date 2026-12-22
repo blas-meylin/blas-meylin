@@ -1,30 +1,33 @@
+
 <p align="center">
   <img src="banner-perfil.jpg" width="100%" alt="Meylin Blas R. Excel, datos y automatización" />
 </p>
 
-## Sobre mí
+<br>
 
-```python
-meylin = {
-    "ubicacion": "Perú",
-    "me_gusta": ["Excel", "ordenar datos"],
-    "aprendiendo": ["SQL", "Python"],
-    "proyecto": "Lettra Colors",
-    "busco": "mi primer trabajo con datos",
-}
-```
+<h2 align="center">Sobre mí</h2>
 
-Me gusta **Excel**, ordenar información y convertirla en reportes fáciles de entender. Practico con proyectos que resuelven tareas reales.
+Soy Meylin. Desarrollo herramientas, con ayuda de inteligencia artificial, para automatizar tareas de diseño, organizar productos y gestionar información comercial.
 
-## Lo que sé y lo que estoy aprendiendo
+Me gusta trabajar con **Excel** y actualmente estoy aprendiendo **SQL, Python y fundamentos de datos**, con interés en Big Data, inteligencia artificial y automatización.
 
-| Herramienta | Nivel | Detalle |
-|:--|:--|:--|
-| **Excel** | Intermedio | Incluye tablas dinámicas |
-| **SQL** | Básico | Aprendiendo |
-| **Python** | Básico | Aprendiendo |
+Aquí comparto proyectos que desarrollo para aplicar lo que voy aprendiendo a necesidades reales.
 
-## Proyectos destacados
+<br>
+
+<h2 align="center">Tecnologías y herramientas</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,postgres,git,github,vscode&theme=dark" height="42" alt="React, TypeScript, Vite, Node.js, Express, PostgreSQL, Git, GitHub y VS Code" />
+</p>
+
+<p align="center">
+  <sub>React · TypeScript · Vite · Node.js · Express · PostgreSQL · Git · GitHub</sub>
+</p>
+
+<br>
+
+<h2 align="center">Proyectos destacados</h2>
 
 ### 01. Lettra Colors
 
@@ -34,13 +37,14 @@ Aplicación integrada en Canva para automatizar la personalización de portadas,
 
 - Selección entre 21 paletas de colores.
 - Personalización de fondos, franjas e ilustraciones SVG compatibles.
-- Reemplazo de nombres, apellidos y grado del estudiante en todas las páginas.
+- Reemplazo de nombres, apellidos y grado del estudiante.
+- Personalización de elementos en distintas páginas de una plantilla compatible.
 
 **Tecnologías:** React, TypeScript, Canva Apps SDK y SVG.
 
-**Cómo la hice:** la idea fue mía. La desarrollé con ayuda de ChatGPT, que me indicaba los cambios, y yo los aplicaba y probaba en Canva.
+**Desarrollo:** idea propia, programada con ayuda de ChatGPT y probada en Canva.
 
-**Estado:** enviada a Canva el 22 de diciembre de 2026 y en revisión.
+**Estado:** Enviada a Canva el 22 de diciembre de 2026 y en revisión.
 
 <p align="center">
   <a href="https://github.com/blas-meylin/lettra-colors-canva-app">
@@ -52,11 +56,15 @@ Aplicación integrada en Canva para automatizar la personalización de portadas,
   <a href="https://github.com/blas-meylin/lettra-colors-canva-app">Ver repositorio y documentación</a>
 </p>
 
+<br>
+
 ---
 
 ### 02. Lettra Hub
 
 Sistema web para administrar productos digitales, registrar ventas y visualizar indicadores comerciales.
+
+Desarrollé este proyecto con ayuda de ChatGPT, que propuso la idea, para centralizar la información comercial en una aplicación con frontend, backend y base de datos relacional.
 
 **Funcionalidades principales:**
 
@@ -72,16 +80,40 @@ Sistema web para administrar productos digitales, registrar ventas y visualizar 
 
 **Infraestructura:** Neon (base de datos) y Render (despliegue web).
 
-**Cómo la hice:** es un proyecto de práctica desarrollado con ayuda de ChatGPT, que propuso la idea y me indicaba los cambios.
-
-**Estado:** versión 1.0 funcional y desplegada.
+**Estado:** Versión 1.0 funcional y desplegada.
 
 <p align="center">
   <a href="https://lettra-hub-app.onrender.com">Ver aplicación web</a>
 </p>
 
-<p align="center"><sub>La aplicación pide inicio de sesión y puede tardar unos segundos en abrir.</sub></p>
+<sub>La aplicación requiere autenticación para acceder a sus funciones administrativas.</sub>
+
+<br>
 
 ---
 
-<p align="center"><sub>Aprendo haciendo: un cuaderno a la vez.<br>Banner creado con ayuda de IA.</sub></p>
+<h2 align="center">Aprendizaje actual</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,py&theme=dark" height="42" alt="PostgreSQL y Python" />
+  &nbsp;
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" height="42" alt="Microsoft Excel" />
+</p>
+
+<p align="center">
+  <sub>SQL · Python · Excel · Fundamentos de datos</sub>
+</p>
+
+- Consultas SQL y organización de información en bases de datos relacionales.
+- Fundamentos de programación con Python.
+- Análisis y organización de datos con Excel, incluidas tablas dinámicas.
+- Interés en arquitectura de datos, Big Data e inteligencia artificial.
+- Aplicación práctica del aprendizaje mediante proyectos propios.
+
+<br>
+
+---
+
+<p align="center">
+  <sub>Proyectos desarrollados para aprender, automatizar procesos y resolver necesidades reales.<br>Banner creado con ayuda de IA.</sub>
+</p>
