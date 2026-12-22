@@ -1,117 +1,55 @@
-
-![Meylin Blas R. - Datos y automatización](banner-perfil.png)
-
-<br>
-
-<h2 align="center">Sobre mí</h2>
-
-Soy Meylin, creadora de **Lettra**, un emprendimiento de plantillas escolares digitales. Desarrollo herramientas para automatizar tareas de diseño, organizar productos y gestionar información comercial de mi emprendimiento.
-
-Actualmente estoy aprendiendo **SQL, Python y fundamentos de datos**, con interés en Big Data, inteligencia artificial y automatización.
-
-Aquí comparto proyectos que desarrollo para aplicar lo que voy aprendiendo a necesidades reales.
-
-<br>
-
-<h2 align="center">Tecnologías y herramientas</h2>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,postgres,git,github,vscode&theme=dark" height="42" alt="React, TypeScript, Vite, Node.js, Express, PostgreSQL, Git, GitHub y VS Code" />
+  <img src="banner-perfil.jpg" width="100%" alt="Meylin Blas R. Excel, datos y automatización" />
 </p>
 
-<p align="center">
-  <sub>React · TypeScript · Vite · Node.js · Express · PostgreSQL · Git · GitHub</sub>
-</p>
+## Sobre mí
 
-<br>
+```python
+meylin = {
+    "ubicacion": "Perú",
+    "me_gusta": ["Excel", "ordenar datos"],
+    "aprendiendo": ["SQL", "Python"],
+    "proyecto": "Lettra Colors",
+    "busco": "mi primer trabajo con datos",
+    "modalidad": ["remoto", "híbrido"],
+}
+```
 
-<h2 align="center">Proyectos destacados</h2>
+Me gusta **Excel**, ordenar información y convertirla en reportes fáciles de entender. Practico con proyectos que resuelven tareas reales.
 
-### 01. Lettra Colors
+## Lo que sé y lo que estoy aprendiendo
 
-Aplicación integrada en Canva para automatizar la personalización de portadas, contraportadas y lomos de cuadernos escolares.
+| Herramienta | Nivel | Detalle |
+|:--|:--|:--|
+| **Excel** | Intermedio | Incluye tablas dinámicas |
+| **SQL** | Básico | Aprendiendo |
+| **Python** | Básico | Aprendiendo |
 
-**Funcionalidades principales:**
-
-- Selección entre 21 paletas de colores.
-- Personalización de fondos, franjas e ilustraciones SVG compatibles.
-- Reemplazo de nombres, apellidos y grado del estudiante.
-- Personalización de elementos en distintas páginas de una plantilla compatible.
-
-**Tecnologías:** React, TypeScript, Canva Apps SDK y SVG.
-
-**Estado:** Versión 1.0 funcional en el entorno de desarrollo de Canva. No publicada en el catálogo de aplicaciones.
-
-<p align="center">
-  <a href="https://github.com/blas-meylin/lettra-colors-canva-app">
-    <img src="lettra_carrusel_best_hq.gif" width="580" alt="Demostración animada de Lettra Colors" />
-  </a>
-</p>
+## Proyectos
 
 <p align="center">
-  <a href="https://github.com/blas-meylin/lettra-colors-canva-app">Ver repositorio y documentación</a>
+  <a href="https://github.com/blas-meylin/lettra-colors-canva-app"><img src="tarjeta-lettra-colors.jpg" width="48%" alt="Lettra Colors: app para Canva, en revisión" /></a>
+  <img src="tarjeta-lettra-hub.jpg" width="48%" alt="Lettra Hub: sistema web de ventas y reportes" />
 </p>
 
-<br>
+<details>
+<summary><b>Lettra Colors: más detalles</b></summary>
 
----
+- **Qué hace:** cambia los colores de portadas, contraportadas y lomos, con 21 paletas. También coloca nombres, apellidos y grado en todas las páginas.
+- **Para quién:** plantillas de Lettra, una marca de portadas escolares.
+- **Cómo la hice:** la idea fue mía. La desarrollé con ayuda de ChatGPT, que me indicaba los cambios, y yo los aplicaba y probaba en Canva.
+- **Estado:** enviada a Canva el 22 de diciembre de 2026 y en revisión.
+- **Código:** [ver repositorio](https://github.com/blas-meylin/lettra-colors-canva-app)
 
-### 02. Lettra Hub
+</details>
 
-Sistema web para administrar productos digitales, registrar ventas y visualizar indicadores comerciales de Lettra.
+<details>
+<summary><b>Lettra Hub: más detalles</b></summary>
 
-Desarrollé este proyecto para centralizar la información del emprendimiento en una aplicación con frontend, backend y base de datos relacional.
+- **Qué hace:** registra productos y ventas, calcula totales y muestra reportes de ingresos, unidades vendidas y productos destacados.
+- **Cómo la hice:** es un proyecto de práctica desarrollado con ayuda de ChatGPT, que propuso la idea y me indicaba los cambios.
+- **Acceso:** la aplicación y el código son privados porque manejan información de ventas.
 
-**Funcionalidades principales:**
+</details>
 
-- Registro, consulta, edición y eliminación de productos.
-- Búsqueda de plantillas por nombre.
-- Registro y edición de ventas con cálculo automático del total.
-- Gestión de operaciones por TikTok Live y WhatsApp.
-- Registro de pagos mediante Yape y Plin.
-- Reportes de ingresos, unidades vendidas y productos destacados.
-- Acceso privado mediante autenticación de administrador.
-
-**Tecnologías:** React, TypeScript, Vite, Node.js, Express, PostgreSQL y Recharts.
-
-**Infraestructura:** Neon (base de datos) y Render (despliegue web).
-
-**Estado:** Versión 1.0 funcional y desplegada.
-
-<p align="center">
-  <a href="https://lettra-hub-app.onrender.com">Ver aplicación web</a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/blas-meylin/lettra-hub">Ver repositorio y documentación</a>
-</p>
-
-<sub>La aplicación requiere autenticación para acceder a sus funciones administrativas. El repositorio puede requerir autorización si se mantiene privado.</sub>
-
-<br>
-
----
-
-<h2 align="center">Aprendizaje actual</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,py&theme=dark" height="42" alt="PostgreSQL y Python" />
-  &nbsp;
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" height="42" alt="Microsoft Excel" />
-</p>
-
-<p align="center">
-  <sub>SQL · Python · Excel · Fundamentos de datos</sub>
-</p>
-
-- Consultas SQL y organización de información en bases de datos relacionales.
-- Fundamentos de programación con Python.
-- Análisis y organización de datos con Excel.
-- Interés en arquitectura de datos, Big Data e inteligencia artificial.
-- Aplicación práctica del aprendizaje mediante proyectos propios.
-
-<br>
-
----
-
-<p align="center">
-  <sub>Proyectos desarrollados para aprender, automatizar procesos y resolver necesidades de Lettra.</sub>
-</p>
+<p align="center"><sub>Aprendo haciendo: un cuaderno a la vez.<br>Imágenes creadas con ayuda de IA.</sub></p>
