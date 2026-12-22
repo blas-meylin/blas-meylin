@@ -7,9 +7,24 @@
 
 <h2 align="center">Sobre mí</h2>
 
-Soy Meylin. Desarrollo herramientas, con ayuda de inteligencia artificial, para automatizar tareas de diseño, organizar productos y gestionar información comercial.
-
-Me gusta trabajar con **Excel** y actualmente estoy aprendiendo **SQL, Python y fundamentos de datos**, con interés en Big Data, inteligencia artificial y automatización.
+```python
+meylin = {
+  "desarrollo": "herramientas con ayuda de IA",
+  "para": [
+    "automatizar tareas de diseño",
+    "organizar productos",
+    "gestionar información comercial",
+  ],
+  "me_gusta": "Excel",
+  "aprendiendo": [
+    "SQL", "Python", "fundamentos de datos",
+  ],
+  "intereses": [
+    "Big Data", "inteligencia artificial",
+    "automatización",
+  ],
+}
+```
 
 Aquí comparto proyectos que desarrollo para aplicar lo que voy aprendiendo a necesidades reales.
 
